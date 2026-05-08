@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+Vertex_Exports/
+.venv/
+env/
+*.mp4
+*.wav
+*.srt
+.exe
